@@ -21,7 +21,9 @@
     ],
     "paths": {
       "@components/*": ["app/components/*"],
-      "@api/*": ["app/api/*"]
+      "@api/*": ["app/api/*"],
+      "@lib/*": ["app/lib/*"],
+      "@app/*": ["app/*"]
     }
   },
   "include": [
